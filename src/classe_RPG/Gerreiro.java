@@ -1,4 +1,12 @@
 package classe_RPG;
 
-public class Gerreiro {
+import informacoes_gerais.dados;
+import inputs.MenuAction;
+
+public class Gerreiro implements MenuAction {
+
+    @Override
+    public void execute() throws InterruptedException {
+
+    }
 }

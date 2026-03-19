@@ -1,4 +1,4 @@
 package informacoes_gerais;
 
-public class dados {
+public record dados (String nome, int level, int vida, int exp, int mana, int stamina, String classe){
 }
